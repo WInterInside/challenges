@@ -1,0 +1,19 @@
+@use "base/mixins" as mixins;
+
+@include mixins.font-face("HagridTrial", "HagridTrial-Italic", 400, italic);
+
+@include mixins.font-face("HagridTrial", "HagridTrial-Regular", 400, normal);
+
+@include mixins.font-face(
+  "HagridTrial",
+  "HagridTextTrial-ExtraboldItalic",
+  700,
+  italic
+);
+
+@include mixins.font-face(
+  "HagridTrial",
+  "HagridTextTrial-Extrabold",
+  900,
+  normal
+);
